@@ -1,0 +1,126 @@
+export const categories = [
+  {
+    id: 'academic',
+    name: 'Academic Education',
+    description: 'School and college subjects for every grade level.',
+    icon: 'BookOpen',
+    imageKey: 'academic',
+    subjects: [
+      'Mathematics',
+      'Physics',
+      'Chemistry',
+      'Biology',
+      'English',
+      'Urdu',
+      'Pakistan Studies',
+      'Islamiyat',
+      'Accounting',
+      'Economics',
+      'Computer Science',
+    ],
+  },
+  {
+    id: 'it',
+    name: 'Information Technology',
+    description: 'Programming, design and digital skills.',
+    icon: 'Laptop',
+    imageKey: 'it',
+    subjects: [
+      'Web Development',
+      'Python Programming',
+      'Graphic Design',
+      'Digital Marketing',
+      'Data Science',
+      'Mobile App Development',
+      'UI/UX Design',
+      'Cybersecurity Basics',
+      'MS Office',
+    ],
+  },
+  {
+    id: 'languages',
+    name: 'Languages',
+    description: 'Local and international language learning.',
+    icon: 'Languages',
+    imageKey: 'languages',
+    subjects: [
+      'English Speaking',
+      'IELTS Preparation',
+      'Arabic',
+      'Chinese',
+      'German',
+      'French',
+      'Punjabi',
+      'Sindhi',
+    ],
+  },
+  {
+    id: 'arts',
+    name: 'Arts & Creative Skills',
+    description: 'Music, art, calligraphy and creative crafts.',
+    icon: 'Palette',
+    imageKey: 'arts',
+    subjects: [
+      'Drawing & Painting',
+      'Calligraphy',
+      'Music (Guitar)',
+      'Music (Piano)',
+      'Photography',
+      'Video Editing',
+      'Fashion Design',
+    ],
+  },
+  {
+    id: 'vocational',
+    name: 'Professional & Vocational Skills',
+    description: 'Career-focused and trade skills training.',
+    icon: 'Briefcase',
+    imageKey: 'vocational',
+    subjects: [
+      'Spoken English for Business',
+      'Project Management',
+      'Sewing & Tailoring',
+      'Cooking & Baking',
+      'Driving Lessons',
+      'Freelancing Skills',
+      'Public Speaking',
+    ],
+  },
+  {
+    id: 'fitness',
+    name: 'Fitness & Personal Development',
+    description: 'Health, wellness and personal growth.',
+    icon: 'HeartPulse',
+    imageKey: 'fitness',
+    subjects: [
+      'Personal Training',
+      'Yoga',
+      'Nutrition Coaching',
+      'Meditation',
+      'Martial Arts',
+      'Life Coaching',
+    ],
+  },
+]
+
+export const allSubjects = categories.flatMap((c) => c.subjects)
+
+export const qualifications = [
+  'Matric',
+  'Intermediate',
+  'Bachelor\'s Degree',
+  'Master\'s Degree',
+  'MPhil',
+  'PhD',
+  'Professional Certification',
+]
+
+export const experienceRanges = [
+  { label: 'Any', value: '' },
+  { label: '1–3 years', value: '1-3' },
+  { label: '3–5 years', value: '3-5' },
+  { label: '5–10 years', value: '5-10' },
+  { label: '10+ years', value: '10+' },
+]
+
+export const teachingModes = ['Online', 'Physical', 'Both']

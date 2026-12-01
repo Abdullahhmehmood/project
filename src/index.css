@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E4FD6;
+  --color-primary-dark: #1539A8;
+  --color-primary-light: #3D6AE8;
+  --color-navy: #0B1733;
+  --color-navy-soft: #152447;
+  --color-surface: #F5F7FB;
+  --color-light-blue: #E8F0FF;
+  --color-accent: #0EA5A4;
+  --color-gold: #C9A227;
+  --color-text: #1F2A44;
+  --color-muted: #6B7A90;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --shadow-card: 0 8px 30px rgba(11, 23, 51, 0.07);
+  --shadow-card-hover: 0 18px 50px rgba(30, 79, 214, 0.16);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-surface font-sans text-text antialiased;
+    background-image:
+      radial-gradient(ellipse at top, rgba(30, 79, 214, 0.05), transparent 45%),
+      radial-gradient(ellipse at bottom right, rgba(14, 165, 164, 0.04), transparent 40%);
+    background-attachment: fixed;
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+
+  img {
+    @apply max-w-full;
+  }
+
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']) {
+    cursor: pointer;
+  }
+}
+
+@layer utilities {
+  .container-app {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .section-title {
+    @apply text-2xl font-extrabold tracking-tight text-navy sm:text-3xl;
+  }
+
+  .glass-panel {
+    @apply border border-white/20 bg-white/10 backdrop-blur-md;
+  }
+
+  .image-cover {
+    @apply h-full w-full object-cover;
+  }
+}
